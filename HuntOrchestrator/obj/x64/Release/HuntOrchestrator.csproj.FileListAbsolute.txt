@@ -1,0 +1,11 @@
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator\obj\x64\Release\HuntOrchestrator.csproj.AssemblyReference.cache
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator\obj\x64\Release\HuntOrchestrator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator\obj\x64\Release\HuntOrchestrator.AssemblyInfoInputs.cache
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator\obj\x64\Release\HuntOrchestrator.AssemblyInfo.cs
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator\obj\x64\Release\HuntOrchestrator.csproj.CoreCompileInputs.cache
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator\bin\x64\Release\HuntOrchestrator.deps.json
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator\bin\x64\Release\HuntOrchestrator.dll
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator\bin\x64\Release\HuntOrchestrator.Core.dll
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator\bin\x64\Release\HuntOrchestrator.Core.pdb
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator\obj\x64\Release\HuntOrch.A32D4679.Up2Date
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator\obj\x64\Release\HuntOrchestrator.dll

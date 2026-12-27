@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Dalamud.NET.Sdk/15.0.0">
+  <PropertyGroup>
+    <AssemblyName>HuntOrchestrator</AssemblyName>
+    <Authors>HarunaAya, Gemini</Authors>
+    <Version>1.0.0.0</Version>
+    <Description>FFXIV A/S 级狩猎自动调度总控插件（联动国服 Sonar、Lifestream、Navex、AEAssist 4，内置车头带车、跨区集结、落地开模式与喊话层防抢开门控）</Description>
+    <RestorePackagesWithLockFile>false</RestorePackagesWithLockFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HuntOrchestrator.Core\HuntOrchestrator.Core.csproj" />
+  </ItemGroup>
+</Project>

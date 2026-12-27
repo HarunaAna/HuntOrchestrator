@@ -1,0 +1,11 @@
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator.Core\bin\x64\Release\net10.0\HuntOrchestrator.Core.deps.json
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator.Core\bin\x64\Release\net10.0\HuntOrchestrator.Core.dll
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator.Core\bin\x64\Release\net10.0\HuntOrchestrator.Core.pdb
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator.Core\obj\x64\Release\net10.0\HuntOrchestrator.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator.Core\obj\x64\Release\net10.0\HuntOrchestrator.Core.AssemblyInfoInputs.cache
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator.Core\obj\x64\Release\net10.0\HuntOrchestrator.Core.AssemblyInfo.cs
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator.Core\obj\x64\Release\net10.0\HuntOrchestrator.Core.csproj.CoreCompileInputs.cache
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator.Core\obj\x64\Release\net10.0\HuntOrchestrator.Core.dll
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator.Core\obj\x64\Release\net10.0\refint\HuntOrchestrator.Core.dll
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator.Core\obj\x64\Release\net10.0\HuntOrchestrator.Core.pdb
+C:\Users\HarunaAya\Downloads\WorkSpace\HuntOrchestrator\HuntOrchestrator.Core\obj\x64\Release\net10.0\ref\HuntOrchestrator.Core.dll

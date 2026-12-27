@@ -1,0 +1,24 @@
+{
+  "Author": "HarunaAya, Gemini",
+  "Name": "HuntOrchestrator",
+  "InternalName": "HuntOrchestrator",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "独立运行的 FFXIV 卫月（Dalamud）A/S 级狩猎调度总控插件。\n通过 IPC 串联国服 Sonar、Lifestream、Navex 与 AEAssist 4，支持 A 车（含落地开与倒数跟车）、S 怪（含 7S/其他S 分流、S 车带车、SS 前置屏蔽与本体场景生成监测、本区吃完自动跨大区对策）、车头纯文本跨服/跨区集结指令、可选本地怪物狩猎招募板、战斗目标防 FATE 抢锁及本地 B 怪视作 S 怪调试模式。输入 /ho 打开主界面，/ho stop 紧急停止。",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "hunt",
+    "orchestrator",
+    "train",
+    "navex",
+    "lifestream",
+    "aeassist",
+    "sonar"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "A/S 级狩猎总控调度插件（国服 Sonar + Lifestream + Navex + AEAssist 4 + 喊话层门控）",
+  "AcceptsFeedback": true
+}
